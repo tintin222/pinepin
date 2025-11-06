@@ -8,7 +8,9 @@ import {
   ApiResponse
 } from '../types';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+// In production (Vercel), use relative URL. In development, use localhost
+const API_BASE_URL = import.meta.env.VITE_API_URL ||
+  (import.meta.env.MODE === 'production' ? '/api' : 'http://localhost:3000/api');
 
 class ApiService {
   private client: AxiosInstance;

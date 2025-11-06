@@ -11,7 +11,13 @@ build/
 .env
 .env.local
 .env.production
-*.env
+backend/.env
+frontend/.env
+
+# Keep example env files
+!.env.example
+!.env.vercel.example
+!backend/.env.example
 
 # Logs
 logs/

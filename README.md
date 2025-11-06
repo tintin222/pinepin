@@ -175,6 +175,42 @@ npm run dev
 
 The frontend will be running at `http://localhost:5173`
 
+## ☁️ Deployment to Vercel
+
+### Quick Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/pinepin)
+
+### Manual Deployment
+
+The project is configured for easy deployment to Vercel. See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for detailed step-by-step instructions.
+
+**Quick Steps:**
+
+1. **Set up MongoDB Atlas** (free tier available)
+   - Create cluster at [mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
+   - Whitelist all IPs (0.0.0.0/0) for Vercel
+   - Get connection string
+
+2. **Deploy to Vercel**
+   - Push code to GitHub
+   - Import to Vercel: [vercel.com/new](https://vercel.com/new)
+   - Framework: Vite (auto-detected)
+   - Deploy!
+
+3. **Add Environment Variables** in Vercel Dashboard:
+   ```
+   MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net/pinepin
+   JWT_SECRET=your-random-secret-key
+   JWT_EXPIRE=7d
+   NODE_ENV=production
+   FRONTEND_URL=https://your-app.vercel.app
+   ```
+
+4. **Redeploy** after adding environment variables
+
+📋 Use **[VERCEL_CHECKLIST.md](./VERCEL_CHECKLIST.md)** for a quick deployment checklist.
+
 ## 🔧 Configuration
 
 ### Environment Variables
