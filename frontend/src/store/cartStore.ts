@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { Cart, CartItem, Product, CryptoCurrency } from '../types';
+import type { Cart, Product, CryptoCurrency } from '../types';
 
 interface CartStore extends Cart {
   addItem: (product: Product, quantity?: number) => void;

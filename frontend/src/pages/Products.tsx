@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Product, ProductCategory } from '../types';
+import type { Product, ProductCategory } from '../types';
 import apiService from '../services/api';
 
 const Products = () => {

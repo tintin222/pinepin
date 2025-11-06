@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Order } from '../types';
+import type { Order } from '../types';
 import apiService from '../services/api';
 
 const Payment = () => {

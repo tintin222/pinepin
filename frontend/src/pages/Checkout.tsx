@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useCartStore } from '../store/cartStore';
-import { CryptoCurrency } from '../types';
+import type { CryptoCurrency } from '../types';
 import apiService from '../services/api';
 
 const Checkout = () => {

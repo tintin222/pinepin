@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { Product, CryptoCurrency } from '../types';
+import type { Product, CryptoCurrency } from '../types';
 import apiService from '../services/api';
 import { useCartStore } from '../store/cartStore';
 
